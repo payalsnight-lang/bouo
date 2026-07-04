@@ -1,0 +1,28 @@
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        <section>
+            <img class="yourslides" src="nature1.PNG" style="height:400px;">
+            <img class="yourslides" src="nature2.PNG" style="height:400px;">
+        </section>
+        <script>
+            yourindex=0;
+            carousal();
+            function carousal(){
+                var i;
+                var x=document.getElementsByClassName("yourslides");
+                for (i=0;i<x.length;i++){
+                    x[i].style.display="none";   
+                }
+                yourindex++;
+                if(yourindex>x.length){
+                    myindex=1
+                }
+                x[yourindex-1].style.display="block";
+                setTimeout(carousal,3000);
+            }
+        </script>
+    </body>
+</html>
